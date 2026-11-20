@@ -1,0 +1,141 @@
+---
+import '../styles/global.css';
+import { href } from '../lib/paths';
+
+interface Props { title: string; description?: string; }
+const { title, description = 'BASPLab advances computational imaging through inverse problems, optimisation and machine learning. From astronomy to medicine, based at Heriot-Watt University, Edinburgh.' } = Astro.props;
+const laboratoryLinks = [
+  { label: 'About', path: '' },
+  { label: 'Members', path: 'people/' },
+  { label: 'Latest Research', path: 'research/' },
+  { label: 'Job Opportunities', path: 'opportunities/' },
+];
+const pathname = Astro.url.pathname.replace(/\/$/, '');
+const active = (path: string) => {
+  if (path === '') return pathname === href('').replace(/\/$/, '');
+  if (path === 'people/' && pathname.startsWith(href('faculty/').replace(/\/$/, ''))) return true;
+  return pathname.startsWith(href(path).replace(/\/$/, ''));
+};
+const laboratoryActive = laboratoryLinks.some((link) => active(link.path));
+const pageTitle = `${title} — BASPLab`;
+const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefined;
+---
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#181c1b" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{pageTitle}</title>
+    {canonical && <link rel="canonical" href={canonical} />}
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="BASPLab" />
+    {canonical && <meta property="og:url" content={canonical} />}
+    <link rel="icon" type="image/svg+xml" href={href('favicon.svg')} />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href={href()} aria-label="BASPLab home"><img src={href('images/basplab-logo.png')} alt="BASPLab — Advancing computational imaging" width="1024" height="322" /></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation"><span class="menu-label">Menu</span><span class="menu-lines" aria-hidden="true"><i></i><i></i></span></button>
+        <nav id="main-navigation" aria-label="Main navigation">
+          <a class="main-nav-link" href={href()} aria-current={laboratoryActive ? 'page' : undefined} style="font-weight: bold;">BASPLab Laboratory</a>
+          <a class="main-nav-link" href="https://basp-group.github.io/BASPLib/">BASPLib Code Library<span aria-hidden="true">↗</span></a>
+          <a class="main-nav-link" href="https://baspfrontiers.org/">BASP Frontiers Conference <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+      <div class="laboratory-nav-shell">
+        <nav class="container laboratory-nav" aria-label="Laboratory sections">
+          {laboratoryLinks.map(link => <a href={href(link.path)} aria-current={active(link.path) ? 'page' : undefined}>{link.label}</a>)}
+        </nav>
+      </div>
+    </header>
+    <slot />
+    <footer class="site-footer">
+      <div class="container footer-top">
+        <span class="footer-label">Find us</span>
+        <p>Heriot-Watt University · Edinburgh, EH14 4AS · Scotland, United Kingdom</p>
+        <a class="footer-university-link" href="https://www.hw.ac.uk/">Heriot-Watt University <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="container footer-bottom"><span>© {new Date().getFullYear()} BASPLab · Heriot-Watt University</span><div><a href="https://www.hw.ac.uk/about/professional-services/governance-and-legal-services/information-governance/protect-information/data-protection-overview/privacy-and-your-data-rights">Privacy</a><a href="https://www.hw.ac.uk/about/our-policies/accessibility">Accessibility</a></div></div>
+    </footer>
+    <script>
+      const toggle = document.querySelector<HTMLButtonElement>('.menu-toggle');
+      const header = document.querySelector<HTMLElement>('.site-header');
+      const nav = document.querySelector<HTMLElement>('#main-navigation');
+      const setMenu = (open: boolean) => {
+        toggle?.setAttribute('aria-expanded', String(open));
+        header?.classList.toggle('menu-open', open);
+        const label = toggle?.querySelector('.menu-label');
+        if (label) label.textContent = open ? 'Close' : 'Menu';
+      };
+      // The navigation stays visible without JavaScript.
+      header?.classList.add('js-navigation');
+      toggle?.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
+      nav?.addEventListener('click', (event) => { if ((event.target as HTMLElement).closest('a')) setMenu(false); });
+      document.addEventListener('keydown', (event) => { if (event.key === 'Escape' && toggle?.getAttribute('aria-expanded') === 'true') { setMenu(false); toggle.focus(); } });
+      document.addEventListener('click', (event) => { if (!header?.contains(event.target as Node)) setMenu(false); });
+      window.matchMedia('(min-width: 1051px)').addEventListener('change', () => setMenu(false));
+    </script>
+  </body>
+</html>
+<style>
+  .skip-link { position: fixed; top: -100px; left: 20px; z-index: 100; background: white; padding: 14px 22px; border: 2px solid var(--accent); }
+  .skip-link:focus { top: 12px; }
+  .site-header { position: sticky; top: 0; z-index: 30; background: rgba(255,255,255,.97); border-bottom: 1px solid var(--line); backdrop-filter: blur(14px); }
+  .header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 98px; gap: 30px; }
+  .brand { width: 174px; flex-shrink: 0; }
+  #main-navigation { display: flex; align-items: center; gap: clamp(22px, 3vw, 42px); }
+  .main-nav-link { position: relative; display: inline-flex; gap: 12px; align-items: center; font-size: .76rem; font-weight: 550; white-space: nowrap; padding: 15px 0; color: #555e5a; }
+  .main-nav-link { gap: 16px; }
+  .main-nav-link:hover, .main-nav-link[aria-current] { color: var(--accent); }
+  .main-nav-link[aria-current]::after { content: ''; width: 4px; height: 4px; border-radius: 50%; position: absolute; bottom: 4px; left: 50%; background: var(--accent); }
+  .laboratory-nav-shell { border-top: 1px solid var(--line); background: var(--paper); }
+  .laboratory-nav { display: flex; align-items: center; gap: 8px; padding-block: 11px; overflow-x: auto; scrollbar-width: none; }
+  .laboratory-nav::-webkit-scrollbar { display: none; }
+  .laboratory-nav a { flex: 0 0 auto; padding: 9px 15px; border-radius: 999px; color: var(--muted); font-size: .78rem; line-height: 1.4; transition: background .2s, color .2s; }
+  .laboratory-nav a:hover { background: var(--soft); color: var(--ink); }
+  .laboratory-nav a[aria-current] { background: var(--ink); color: white; }
+  .menu-toggle { display: none; }
+  .site-footer { background: #f1f3f0; border-top: 1px solid var(--line); }
+  .footer-top { display: flex; align-items: center; gap: clamp(22px, 3vw, 42px); padding-block: 30px; }
+  .footer-top p { min-width: 0; padding-left: clamp(22px, 3vw, 42px); border-left: 1px solid #cbd4cd; color: var(--muted); font-size: .76rem; line-height: 1.6; }
+  .footer-university-link { display: inline-flex; align-items: center; gap: 12px; margin-left: auto; color: var(--muted); font-size: .76rem; white-space: nowrap; }
+  .footer-university-link:hover { color: var(--accent); }
+  .footer-label { flex: 0 0 auto; color: var(--accent); font-size: .65rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 650; display: block; }
+  .footer-bottom a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
+  .footer-bottom { padding-block: 23px; border-top: 1px solid #d5dbd5; color: var(--muted); display: flex; justify-content: space-between; gap: 24px; font-size: .63rem; }
+  .footer-bottom > div { display: flex; gap: 26px; }
+  @media (max-width: 1050px) {
+    .header-inner { min-height: 84px; flex-wrap: wrap; gap: 0; }
+    .brand { width: 156px; margin-block: 16px; }
+    #main-navigation { flex-basis: 100%; padding: 12px 0 24px; flex-wrap: wrap; }
+    .js-navigation .menu-toggle { display: inline-flex; gap: 14px; align-items: center; border: 0; background: none; padding: 10px 0 10px 16px; font-size: .8rem; }
+    .menu-lines { display: flex; flex-direction: column; gap: 5px; }
+    .menu-lines i { width: 20px; height: 1px; background: var(--ink); transition: transform .2s; }
+    .menu-open .menu-lines i:first-child { transform: translateY(3px) rotate(45deg); }
+    .menu-open .menu-lines i:last-child { transform: translateY(-3px) rotate(-45deg); }
+    .js-navigation #main-navigation { display: none; }
+    .js-navigation.menu-open #main-navigation { display: flex; }
+  }
+  @media (max-width: 640px) {
+    .header-inner { min-height: 77px; }
+    .brand { width: 145px; }
+    #main-navigation { gap: 0; flex-direction: column; align-items: stretch; }
+    .main-nav-link { width: 100%; justify-content: space-between; padding: 12px 0; font-size: .9rem; }
+    .main-nav-link[aria-current]::after { left: auto; right: 2px; top: 50%; bottom: auto; }
+    .laboratory-nav { width: 100%; padding-inline: 20px; gap: 5px; }
+    .laboratory-nav a { padding: 8px 12px; font-size: .74rem; }
+    .footer-top { align-items: flex-start; flex-wrap: wrap; gap: 18px; padding-block: 28px; }
+    .footer-top p { padding-left: 18px; }
+    .footer-university-link { flex-basis: 100%; margin-left: 0; padding-left: calc(18px + 3.15rem); }
+    .footer-bottom { flex-direction: column; gap: 10px; }
+    .footer-bottom > div { flex-wrap: wrap; gap: 20px; }
+  }
+
+</style>

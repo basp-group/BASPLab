@@ -1,0 +1,177 @@
+{
+  "updatedAt": "2026-11-19T14:50:23.236Z",
+  "groups": {
+    "yves": {
+      "source": "https://researchportal.hw.ac.uk/en/persons/yves-wiaux/publications/?format=rss",
+      "updatedAt": "2026-11-19T14:50:23.236Z",
+      "publications": [
+        {
+          "title": "R2D2 for event-horizon-scale imaging",
+          "url": "https://researchportal.hw.ac.uk/en/publications/r2d2-for-event-horizon-scale-imaging/",
+          "publishedAt": "2026-11-11T00:00:00.000Z",
+          "publishedLabel": "11 Nov 2026",
+          "details": "Chu, C. S. , Shome, S., Dawson, A. & Wiaux, Y. , 11 Nov 2026 , (In preparation) In: The Astrophysical Journal Supplement.",
+          "type": "Research output : Contribution to journal › Article › peer-review"
+        },
+        {
+          "title": "A distributed resource-adaptive implementation of the widefield radio-interferometric measurement model for scalable image formation",
+          "url": "https://researchportal.hw.ac.uk/en/publications/a-distributed-resource-adaptive-implementation-of-the-widefield-r/",
+          "publishedAt": "2026-10-01T00:00:00.000Z",
+          "publishedLabel": "Oct 2026",
+          "details": "Dabbech, A. & Wiaux, Y. , Oct 2026 , In: The Astrophysical Journal Supplement. 286 , 2 , 65.",
+          "type": "Research output : Contribution to journal › Article › peer-review"
+        },
+        {
+          "title": "HyperAIRI: a physics-informed plug-and-play algorithm for hyperspectral image formation in radio interferometry",
+          "url": "https://researchportal.hw.ac.uk/en/publications/hyperairi-a-physics-informed-plug-and-play-algorithm-for-hyperspe/",
+          "publishedAt": "2026-08-17T00:00:00.000Z",
+          "publishedLabel": "17 Aug 2026",
+          "details": "Tang, C., Dabbech, A. , Jackson, A. & Wiaux, Y. , 17 Aug 2026 , In: Proceedings of SPIE. 14153",
+          "type": "Research output : Contribution to journal › Conference article"
+        },
+        {
+          "title": "A New Concept for Compressive Radio-interferometric Imaging: the Modulated Rank-one Projection Model",
+          "url": "https://researchportal.hw.ac.uk/en/publications/a-new-concept-for-compressive-radio-interferometric-imaging-the-m/",
+          "publishedAt": "2026-08-17T00:00:00.000Z",
+          "publishedLabel": "17 Aug 2026",
+          "details": "Chu, C. S., Leblanc, O., Dabbech, A. & Wiaux, Y. , 17 Aug 2026 , In: Proceedings of SPIE. 14153",
+          "type": "Research output : Contribution to journal › Conference article"
+        },
+        {
+          "title": "HyperAIRI: A Plug-and-play Algorithm for Precise Hyperspectral Image Reconstruction in Radio Interferometry",
+          "url": "https://researchportal.hw.ac.uk/en/publications/hyperairi-a-plug-and-play-algorithm-for-precise-hyperspectral-ima/",
+          "publishedAt": "2026-03-01T00:00:00.000Z",
+          "publishedLabel": "Mar 2026",
+          "details": "Tang, C., Dabbech, A. , Jackson, A. & Wiaux, Y. , Mar 2026 , In: The Astrophysical Journal Supplement. 283 , 1 , 9.",
+          "type": "Research output : Contribution to journal › Article › peer-review"
+        },
+        {
+          "title": "Transformer-based scalable DNN series for interferometric imaging with R2D2",
+          "url": "https://researchportal.hw.ac.uk/en/publications/transformer-based-scalable-dnn-series-for-interferometric-imaging/",
+          "publishedAt": "2026-01-01T00:00:00.000Z",
+          "publishedLabel": "2026",
+          "details": "Aghabiglou, A. , Tang, C., Chu, C. S., Dabbech, A. & Wiaux, Y. , 2026 , (In preparation) In: The Astrophysical Journal Supplement.",
+          "type": "Research output : Contribution to journal › Article › peer-review"
+        },
+        {
+          "title": "uR2D2: an unsupervised learning formulation of the R2D2 paradigm for Radio-interferometric Imaging",
+          "url": "https://researchportal.hw.ac.uk/en/publications/ur2d2-an-unsupervised-learning-formulation-of-the-r2d2-paradigm-f/",
+          "publishedAt": "2026-01-01T00:00:00.000Z",
+          "publishedLabel": "2026",
+          "details": "Tajja, A., Thiran, J.-P., Kneib, J. P. & Wiaux, Y. , 2026 , (In preparation) In: The Astrophysical Journal Supplement.",
+          "type": "Research output : Contribution to journal › Article › peer-review"
+        },
+        {
+          "title": "Restoration Networks for Large-Scale High Dynamic-Range Radio Interferometry Imaging",
+          "url": "https://researchportal.hw.ac.uk/en/publications/restoration-networks-for-large-scale-high-dynamic-range-radio-int/",
+          "publishedAt": "2026-01-01T00:00:00.000Z",
+          "publishedLabel": "2026",
+          "details": "Torki, M., Tang, C., Chu, C. S., Dabbech, A. & Wiaux, Y. , 2026 , (In preparation) In: The Astrophysical Journal Supplement.",
+          "type": "Research output : Contribution to journal › Article › peer-review"
+        },
+        {
+          "title": "RAndom PHased Arrays for data dimensionality reduction in radio astronomy (RAPHA): from compressed acquisition to image formation",
+          "url": "https://researchportal.hw.ac.uk/en/publications/random-phased-arrays-for-data-dimensionality-reduction-in-radio-a/",
+          "publishedAt": "2026-01-01T00:00:00.000Z",
+          "publishedLabel": "2026",
+          "details": "Chu, C. S. , Leblanc, O., Jacques, L., Dabbech, A. & Wiaux, Y. , 2026 , (In preparation) In: The Astrophysical Journal Supplement.",
+          "type": "Research output : Contribution to journal › Article › peer-review"
+        },
+        {
+          "title": "Africanus III. pfb-imaging–A flexible radio interferometric imaging suite",
+          "url": "https://researchportal.hw.ac.uk/en/publications/africanus-iii-pfb-imaginga-flexible-radio-interferometric-imaging/",
+          "publishedAt": "2026-01-01T00:00:00.000Z",
+          "publishedLabel": "Jan 2026",
+          "details": "Bester, H. L., Kenyon, J. S., Repetti, A. , Perkins, S. J., Smirnov, O. M., Blecher, T., Mhiri, Y., Roth, J., Heywood, I., Wiaux, Y. & Hugo, B. V., Jan 2026 , In: Astronomy and Computing. 54 , 100996.",
+          "type": "Research output : Contribution to journal › Article › peer-review"
+        }
+      ]
+    },
+    "kazu": {
+      "source": "https://researchportal.hw.ac.uk/en/persons/kazunori-akiyama/publications/?format=rss",
+      "updatedAt": "2026-11-12T14:48:49.128Z",
+      "publications": [
+        {
+          "title": "Dynamics and geometry of the inner sub-parsec-scale jet in 3C 279 observed with the Event Horizon Telescope",
+          "url": "https://researchportal.hw.ac.uk/en/publications/dynamics-and-geometry-of-the-inner-sub-parsec-scale-jet-in-3c-279/",
+          "publishedAt": "2026-09-25T00:00:00.000Z",
+          "publishedLabel": "25 Sept 2026",
+          "details": "Mueller, H., von Fellenberg, S. D., Zeng, A.-L., Tiede, P., Krichbaum, T. P., Gold, R., Savolainen, T. K., Kim, J.-Y., Peng, S., Toscano, T., Janssen, M., Georgiev, B., Nair, D. G., Natarajan, I., Blackburn, L., The Event Horizon Telescope Collaboration , Akiyama, K. , Albentosa-Ruíz, E., Alberdi, A. & Alef, W. & 31 others , Algaba, J. C., Amanaganti, R. G., Anantua, R., Antonopoulou, E., Asada, K., Azulay, R., Baczko, A.-K., Ball, D., Bandyopadhyay, B., Barrett, J., Bauböck, M., Benson, B. A., Bintley, D., Blundell, R., Bouman, K. L., Bower, G. C., Bremer, M., Brissenden, R., Britzen, S., Broderick, A. E., Broguiere, D., Bronzwaer, T., Bustamante, S., Carlos, D. F., Carlstrom, J. E., Chael, A. A., Chan, C.-K., Chang, C.-S., Chang, D. O., Chatterjee, K. & Chavez, E. , 25 Sept 2026 , In: Astronomy and Astrophysics.",
+          "type": "Research output : Contribution to journal › Article › peer-review"
+        },
+        {
+          "title": "Observational Evidence of an Internal Shock Collision in the Relativistic Jet of the Nearby Radio Galaxy 3C 111",
+          "url": "https://researchportal.hw.ac.uk/en/publications/observational-evidence-of-an-internal-shock-collision-in-the-rela/",
+          "publishedAt": "2026-09-20T00:00:00.000Z",
+          "publishedLabel": "20 Sept 2026",
+          "details": "Kawamura, K., Kino, M., Honma, M., Hada, K., Tiede, P., Kravchenko, E. V., Giroletti, M., Lico, R., Akiyama, K. , Takamura, M., D'Ammando, F., Orienti, M., Giovannini, G., Tazaki, F., Sohn, B. W., Buttaccio, S., Cui, L., Maccaferri, G., Melis, A. & Melnikov, A. & 4 others , Migoni, C., Stagni, M., Wajima, K. & Sakai, T. , 20 Sept 2026 , (Accepted/In press) In: Astrophysical Journal.",
+          "type": "Research output : Contribution to journal › Article › peer-review"
+        },
+        {
+          "title": "Resolving Nearby Supermassive Black Holes with the Black Hole Explorer",
+          "url": "https://researchportal.hw.ac.uk/en/publications/resolving-nearby-supermassive-black-holes-with-the-black-hole-exp/",
+          "publishedAt": "2026-09-15T00:00:00.000Z",
+          "publishedLabel": "15 Sept 2026",
+          "details": "Akiyama, Y., Akiyama, K. , Pesce, D. W., Palumbo, D. C. M., Ricarte, A., Tiede, P., Martinez, M. N., Yoshida, H., Broderick, A. E., Higuchi, A. E., Issaoun, S., Nagar, N. M., Niinuma, K., Ramakrishnan, V. & Zhang, X. A., 15 Sept 2026 , In: Publications of the Astronomical Society of the Pacific. 138 , 9 , 094102.",
+          "type": "Research output : Contribution to journal › Article › peer-review"
+        },
+        {
+          "title": "Broadband multiwavelength properties of the archetypal blazar 3C 279 during the 2017 Event Horizon Telescope campaign",
+          "url": "https://researchportal.hw.ac.uk/en/publications/broadband-multiwavelength-properties-of-the-archetypal-blazar-3c-/",
+          "publishedAt": "2026-09-04T00:00:00.000Z",
+          "publishedLabel": "4 Sept 2026",
+          "details": "Principe, G., Algaba, J. C., Aviano, E., Cheong, W. Y., Hada, K., Haggard, D., Hahn, A., Jorstad, S. G., Kravchenko, E. V., Kovalev, Y. Y., Lee, S.-S., Lisakov, M., Markoff, S., Marscher, A. P., Sasada, M., Voitsik, P. A., The Event Horizon Telescope Collaboration , Akiyama, K. , Albentosa-Ruíz, E. & Alberdi, A. & 37 others , Alef, W., Amanaganti, R. G., Anantua, R., Antonopoulou, E., Asada, K., Azulay, R., Baczko, A.-K., Ball, D., Bandyopadhyay, B., Barrett, J., Bauböck, M., Benson, B. A., Bintley, D., Blackburn, L., Blundell, R., Bouman, K. L., Bower, G. C., Bremer, M., Brissenden, R., Britzen, S., Broderick, A. E., Broguiere, D., Bronzwaer, T., Bustamante, S., Carlos, D. F., Carlstrom, J. E., Chael, A. A., Chan, C.-K., Chang, C.-S., Chang, D. O., Chatterjee, K., Chavez, E., Chen, M.-T., Chen, Y., Cheng, X., Chichura, P. & The MAGIC collaboration , 4 Sept 2026 , In: Astronomy and Astrophysics.",
+          "type": "Research output : Contribution to journal › Article › peer-review"
+        },
+        {
+          "title": "Data processor subsystem for the Black Hole Explorer",
+          "url": "https://researchportal.hw.ac.uk/en/publications/data-processor-subsystem-for-the-black-hole-explorer/",
+          "publishedAt": "2026-08-21T00:00:00.000Z",
+          "publishedLabel": "21 Aug 2026",
+          "details": "Srinivasan, R., Gray, S., Chaves, R., Primiani, R., Aminot, G., Joyce, S., Martens, D., Mpi, R., Zervigon, E. A., Akiyama, K. , Baturin, R., Bilyeu, B., Fernandez, M., Ford, J., Franks, S., Freeman, M., Galison, P., Gauron, T., Houston, J. & Johnson, M. D. & 6 others , Levin, H., Marrone, D. P., Marquez, V., Test, J., Wang, J. & Weintroub, J. , 21 Aug 2026 , Space Telescopes and Instrumentation 2026: Optical, Infrared, and Millimeter Wave: SPIE Astronomical Telescopes + Instrumentation. SPIE , 1414556. (Proceedings of SPIE Astronomical Telescopes + Instrumentation; vol. 14145).",
+          "type": "Research output : Chapter in Book/Report/Conference proceeding › Conference contribution"
+        },
+        {
+          "title": "The black hole explorer (BHEX)",
+          "url": "https://researchportal.hw.ac.uk/en/publications/the-black-hole-explorer-bhex/",
+          "publishedAt": "2026-08-18T00:00:00.000Z",
+          "publishedLabel": "18 Aug 2026",
+          "details": "Johnson, M. D., Akiyama, K. , Baturin, R., Galison, P., Houston, J., Issaoun, S., Lupsasca, A. & Marrone, D. P., 18 Aug 2026 .",
+          "type": "Research output : Contribution to conference › Abstract › peer-review"
+        },
+        {
+          "title": "Black hole explorer mission development in Japan",
+          "url": "https://researchportal.hw.ac.uk/en/publications/black-hole-explorer-mission-development-in-japan/",
+          "publishedAt": "2026-08-17T00:00:00.000Z",
+          "publishedLabel": "17 Aug 2026",
+          "details": "Akiyama, K. , Honma, M., Doi, A., Koyama, S., Niinuma, K., Hada, K., Akiyama, Y., Baturin, R., Galison, P., Grimes, P. K., Hagiwara, Y., Hayashi, T. J., Higuchi, A. E., Houston, J., Johnson, M. D., Kawashima, T., Marrone, D. P., Murayama, Y., Ohsuga, K. & Rana, H. & 4 others , Sano, H., Tong, E., Tsunetoe, Y. & Uzawa, Y. , 17 Aug 2026 , Radio Telescopes, Technologies, and Methods. SPIE , 1415315. (Proceedings of SPIE; vol. 14153).",
+          "type": "Research output : Chapter in Book/Report/Conference proceeding › Conference contribution"
+        },
+        {
+          "title": "The Black Hole Explorer Mission: Vision and Motivation",
+          "url": "https://researchportal.hw.ac.uk/en/publications/the-black-hole-explorer-mission-vision-and-motivation/",
+          "publishedAt": "2026-08-03T00:00:00.000Z",
+          "publishedLabel": "3 Aug 2026",
+          "details": "Akiyama, K. , 3 Aug 2026 .",
+          "type": "Research output : Contribution to conference › Abstract"
+        },
+        {
+          "title": "2026 M87* Movie Delivery Planning",
+          "url": "https://researchportal.hw.ac.uk/en/publications/2026-m87-movie-delivery-planning/",
+          "publishedAt": "2026-06-23T00:00:00.000Z",
+          "publishedLabel": "23 Jun 2026",
+          "details": "Akiyama, K. , 23 Jun 2026 .",
+          "type": "Research output : Contribution to conference › Abstract"
+        },
+        {
+          "title": "Next-Generation Science and the Role of JCMT in EHT and BHEX",
+          "url": "https://researchportal.hw.ac.uk/en/publications/next-generation-science-and-the-role-of-jcmt-in-eht-and-bhex/",
+          "publishedAt": "2026-06-09T00:00:00.000Z",
+          "publishedLabel": "9 Jun 2026",
+          "details": "Akiyama, K. , 9 Jun 2026 .",
+          "type": "Research output : Contribution to conference › Abstract"
+        }
+      ]
+    }
+  }
+}

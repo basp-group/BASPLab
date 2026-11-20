@@ -1,0 +1,40 @@
+name: Update group publications
+
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-pure-publications
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the site
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Fetch group publications from Pure
+        run: node scripts/update-publications.mjs
+
+      - name: Commit an updated snapshot
+        run: |
+          if git diff --quiet -- src/data/publications.json; then
+            echo "Pure has no group publication changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/publications.json
+          git commit -m "chore: refresh group publications"
+          git push
