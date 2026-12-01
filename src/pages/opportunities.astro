@@ -1,0 +1,83 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../layouts/Layout.astro';
+import { href } from '../lib/paths';
+
+const faculty = (await getCollection('people')).filter((person) => person.data.group === 'faculty');
+const enquiryContacts = [
+  {
+    label: 'Contact Prof. Wiaux',
+    email: faculty.find((person) => person.data.name.includes('Wiaux'))?.data.email,
+  },
+  {
+    label: 'Contact Prof. Akiyama',
+    email: faculty.find((person) => person.data.name.includes('Akiyama'))?.data.email,
+  },
+];
+---
+
+<Layout title="Job Opportunities" description="Explore PhD and postdoctoral research enquiries at BASPLab and help advance computational imaging from astronomy to medicine.">
+  <main id="main">
+    <section class="page-header container opportunities-heading"><p class="eyebrow">Job Opportunities</p><div class="heading-grid"><h1>Your curiosity.<br />Our next discovery.</h1><p>Help shape how we see the universe and understand the human body. Explore opportunities to contribute to BASPLab.</p></div></section>
+
+    <section class="container opportunities-layout" aria-labelledby="opportunities-title">
+      <div class="opportunities-intro">
+        <p class="eyebrow">Join the conversation</p>
+        <h2 id="opportunities-title">Research starts with a question.</h2>
+        <p>Interested in doctoral or postdoctoral research? BASP welcomes expressions of interest from prospective researchers.</p>
+        <p class="enquiry-guidance">To enquire about opportunities, please explore the lab’s work in <a href={href('research/')}>Latest Research</a>, and contact us via email with a brief introduction, your CV, and a short motivation letter outlining your research interests and how they align with our research.</p>
+      </div>
+      <div class="enquiry-switcher">
+        <div class="enquiry-actions" aria-label="Research enquiry groups">
+          {enquiryContacts.map((contact) => contact.email && (
+            <a
+              class="enquiry-button"
+              href={`mailto:${contact.email}`}
+              aria-label={`Email ${contact.label} about PhD or postdoctoral research opportunities`}
+            >
+              <span>{contact.label}</span><span aria-hidden="true">↗</span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+
+  </main>
+</Layout>
+
+<style>
+  .opportunities-heading { padding-bottom: 70px; }
+  .heading-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 55px; align-items: end; }
+  h1 { font-size: clamp(2.7rem, 4.6vw, 4.7rem); font-weight: 500; letter-spacing: -.055em; line-height: 1.07; margin: 20px 0 0; }
+  .heading-grid > p { color: var(--muted); line-height: 1.75; font-size: 1.07rem; margin: 0 0 4px; max-width: 370px; }
+  .opportunities-layout { border-top: 1px solid var(--line); padding-top: 45px; padding-bottom: 100px; }
+  .opportunities-intro { max-width: none; }
+  .opportunities-intro h2 { font-size: 2rem; letter-spacing: -.04em; font-weight: 500; line-height: 1.2; margin: 20px 0; }
+  .opportunities-intro > p:not(.eyebrow) { color: var(--muted); line-height: 1.75; font-size: .98rem; max-width: none; margin-bottom: 18px; hyphens: none; }
+  .enquiry-guidance a { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
+  .enquiry-switcher { margin-top: 42px; }
+  .enquiry-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .enquiry-button { display: inline-flex; align-items: center; justify-content: space-between; gap: 28px; padding: 13px 19px; border: 1px solid var(--ink); border-radius: 999px; color: white; background: var(--ink); font-size: .82rem; font-weight: 600; transition: background .2s, border-color .2s; }
+  .enquiry-button:hover { background: var(--accent); border-color: var(--accent); }
+  @media (max-width: 800px) { .heading-grid { grid-template-columns: 1fr; gap: 25px; } .opportunities-heading { padding-bottom: 40px; } .opportunities-layout { padding-bottom: 60px; } .opportunities-intro h2 br { display: none; } }
+  @media (max-width: 680px) { .enquiry-switcher { margin-top: 34px; } .enquiry-button { padding: 11px 15px; gap: 20px; } }
+
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: clamp(2rem, 7.5vw, 2.6rem);
+    line-height: 1.13;
+    letter-spacing: -0.045em;
+  }
+
+  .heading-grid {
+    gap: 18px;
+  }
+
+  .heading-grid > p {
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+}
+
+</style>

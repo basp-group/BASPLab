@@ -1,0 +1,225 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { href } from '../lib/paths';
+---
+
+<Layout title="Advancing computational imaging">
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-intro">
+        <div>
+          <span class="eyebrow hero-eyebrow"><span class="status-dot" aria-hidden="true"></span>BASP computational imaging Research Laboratory · Edinburgh</span>
+          <h1 id="hero-title">Seeing further.<br /><span>Understanding more.</span></h1>
+        </div>
+        <div class="hero-description">
+          <p>We develop the mathematics, algorithms and AI that turn complex measurements into meaningful images.</p>
+        </div>
+      </div>
+
+      <figure class="hero-figure">
+        <img class="cosmic-image" src={href('images/Cosmic_Threads.png')} alt="Conceptual illustration connecting an astronomical structure with a human brain through computational imaging" width="2172" height="740" fetchpriority="high" />
+
+        <div class="figure-shade" aria-hidden="true"></div>
+        <div class="figure-copy">
+          <span class="figure-eyebrow">From astronomy to medicine</span>
+          <h2>Revealing what<br />lies beyond<br />the measurements.</h2>
+          <br />
+          <a>Precision. Robustness. Scalability.</a>
+        </div>
+      </figure>
+
+      <!--<div class="hero-bottom"><span>Precision. Robustness. Scalability.</span><span>Heriot-Watt University, Edinburgh, Scotland</span></div>-->
+    </section>
+
+    <section id="about" class="about-section section container" aria-labelledby="about-title">
+      <div class="about-heading">
+        <span class="eyebrow">About the lab</span>
+      </div>
+      <div class="about-content">
+        <div class="about-copy">
+          <h2 id="about-title">Our research ethos.</h2>
+          <p>BASP advances computational imaging by connecting mathematical foundations and algorithms with applications in astronomy and medicine.</p>
+          <p>Our aim is to form images from measured data with precision, robustness and scalability. We work on inverse problems, sampling, dimensionality reduction, signal recovery and uncertainty quantification, using machine learning, optimisation and Bayesian sampling.</p>
+          <p>Applications range from radio interferometry and optical imaging to MRI and ultrasound, supported by high-performance computing.</p>
+        </div>
+        <div class="lab-video"><iframe src="https://www.youtube-nocookie.com/embed/ggKRAUUuMcg?start=1" title="BASP: Biomedical and Astronomical Signal Processing at Heriot-Watt" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+        <!--<a class="text-link" href="https://www.youtube.com/watch?v=ggKRAUUuMcg&t=1s">Watch the laboratory introduction on YouTube <span aria-hidden="true">↗</span></a>-->
+      </div>
+    </section>
+  </main>
+</Layout>
+
+<style>
+  .hero { padding-top: 62px; }
+  .hero-intro { display: grid; grid-template-columns: 1.9fr 1fr; gap: 65px; align-items: end; padding-bottom: 48px; }
+  .hero-eyebrow { display: flex; align-items: center; gap: 10px; margin-bottom: 26px; font-size: .64rem; }
+  .status-dot { width: 6px; height: 6px; background: var(--accent); border-radius: 50%; }
+  h1 { font-size: clamp(2.7rem, 5.15vw, 5rem); line-height: 1.07; letter-spacing: -.065em; }
+  h1 span { color: #717974; }
+  .hero-description { padding-bottom: 5px; max-width: 440px; }
+  .hero-description p { font-size: .98rem; color: var(--muted); line-height: 1.75; }
+  .hero-figure { position: relative; height: clamp(330px, 27vw, 410px); overflow: hidden; background: #030504; border-radius: 5px; color: white; }
+  .cosmic-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center center; }
+  .figure-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(3,5,4,.98) 0%, rgba(3,5,4,.82) 24%, rgba(3,5,4,.28) 49%, rgba(3,5,4,0) 68%); }
+  .figure-copy { position: relative; padding: 40px 48px; }
+  .figure-eyebrow { display: block; font-size: .59rem; text-transform: uppercase; letter-spacing: .16em; color: #becfc4; margin-bottom: 22px; }
+  .figure-copy h2 { font-size: clamp(2rem, 3vw, 2.8rem); font-weight: 400; line-height: 1.12; letter-spacing: -.04em; }
+  .figure-link { display: inline-flex; align-items: center; gap: 40px; font-size: .73rem; margin-top: 22px; padding-bottom: 8px; border-bottom: 1px solid #627267; }
+  .figure-link:hover { color: #b5e5cc; border-color: #b5e5cc; }
+  .hero-bottom { display: flex; justify-content: space-between; gap: 20px; padding-block: 18px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: .64rem; }
+  .about-section { display: block; }
+  .about-heading { margin-bottom: 24px; }
+  .about-content { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(42px, 6vw, 88px); align-items: center; }
+  .about-copy h2 { margin-bottom: 28px; }
+  .about-copy p { color: var(--muted); font-size: 1rem; margin-bottom: 15px; }
+  .about-content .text-link { margin-top: 16px; }
+  .lab-video { width: 100%; aspect-ratio: 16 / 9; background: #181c1b; }
+  .lab-video iframe { width: 100%; height: 100%; border: 0; }
+  @media (max-width: 1100px) { .hero-intro { gap: 30px; grid-template-columns: 1.8fr 1fr; } .hero-description p { font-size: .86rem; } }
+  @media (max-width: 800px) { .hero { padding-top: 42px; } .hero-intro { grid-template-columns: 1fr; gap: 25px; padding-bottom: 32px; } h1 { font-size: clamp(2.8rem, 7.3vw, 4.4rem); } .hero-description { max-width: 550px; } .hero-description p { font-size: .95rem; } .hero-figure { height: 380px; } .figure-copy { padding: 35px; } .cosmic-image { object-position: 63% center; } .about-content { grid-template-columns: 1fr; gap: 32px; } }
+  @media (max-width: 600px) { .hero-eyebrow { font-size: .53rem; letter-spacing: .12em; margin-bottom: 22px; } h1 { font-size: clamp(2.45rem, 8.6vw, 3.5rem); } .hero .hero-figure { height: 410px; } .figure-copy { padding: 30px 26px; } .figure-copy h2 { font-size: 2.1rem; } .figure-eyebrow { font-size: .51rem; margin-bottom: 20px; } .cosmic-image { object-position: 70% center; opacity: .72; } .figure-shade { background: linear-gradient(90deg, rgba(3,5,4,.96) 0%, rgba(3,5,4,.78) 40%, rgba(3,5,4,.28) 100%); } .hero-bottom { font-size: .58rem; } .hero-bottom > span:last-child { display: none; } }
+
+
+
+@media (max-width: 600px) {
+  .hero {
+    padding-top: 28px;
+  }
+
+  .hero-intro {
+    gap: 18px;
+    padding-bottom: 24px;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.8rem, 8vw, 2.4rem);
+    line-height: 1.13;
+    letter-spacing: -0.05em;
+  }
+
+  .hero-description p {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  /* Keep the image and text overlaid */
+  .hero .hero-figure {
+    position: relative;
+    height: clamp(310px, 85vw, 390px);
+    display: block;
+    overflow: hidden;
+  }
+
+  .hero .cosmic-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 65% center;
+    opacity: 0.9;
+  }
+
+  /* Darken the left side for readable text */
+  .hero .figure-shade {
+    display: block;
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      90deg,
+      rgba(3,5,4,0.96) 0%,
+      rgba(3,5,4,0.78) 40%,
+      rgba(3,5,4,0.15) 100%
+    );
+  }
+
+  /* Position text over the left side */
+  .hero .figure-copy {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 22px 20px;
+  }
+
+  .hero .figure-copy h2 {
+    font-size: clamp(1.25rem, 6vw, 1.85rem);
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+  }
+
+  .hero .figure-eyebrow {
+    font-size: 0.62rem;
+    margin-bottom: 14px;
+  }
+
+  .hero .figure-copy > br {
+    display: none;
+  }
+
+  .hero .figure-copy > a {
+    display: block;
+    font-size: 0.76rem;
+    line-height: 1.5;
+    margin-top: 22px;
+  }
+}
+
+
+@media (max-width: 600px) {
+
+  .hero .hero-figure {
+    position: relative;
+    height: 400px;
+    display: block;
+    background: #030504;
+    overflow: hidden;
+  }
+
+  .hero .cosmic-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    opacity: 1;
+  }
+
+  .hero .figure-shade {
+    display: block;
+  }
+
+  .hero .figure-copy {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  .hero .figure-copy h2 {
+    font-size: clamp(1.3rem, 5.5vw, 1.8rem);
+    line-height: 1.15;
+  }
+
+  .hero .figure-copy > br {
+    display: none;
+  }
+
+  .hero .figure-copy > a {
+    margin-top: 18px;
+    font-size: 0.75rem;
+  }
+}
+
+
+
+
+</style>

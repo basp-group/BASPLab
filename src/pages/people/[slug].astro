@@ -1,0 +1,63 @@
+---
+import { getCollection, render } from 'astro:content';
+import type { CollectionEntry } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import { href } from '../../lib/paths';
+
+export async function getStaticPaths() {
+  return (await getCollection('people', ({ data }) => data.group === 'member')).map((person) => ({ params: { slug: person.id }, props: { person } }));
+}
+
+interface Props { person: CollectionEntry<'people'> }
+const { person } = Astro.props;
+const { Content } = await render(person);
+const faculty = await getCollection('people', ({ data }) => data.group === 'faculty');
+const labEmail = faculty.find((entry) => entry.data.name.includes('Wiaux'))?.data.email ?? 'y.wiaux@hw.ac.uk';
+const name = person.data.displayName ?? person.data.name;
+const email = person.data.email ?? labEmail;
+const subject = encodeURIComponent(`BASPLab enquiry for ${person.data.name}`);
+const initials = person.data.name.split(' ').filter(Boolean).map((part) => part[0]).filter((_, index, array) => index === 0 || index === array.length - 1).join('');
+---
+
+<Layout title={name} description={`${name} is a ${person.data.role.toLowerCase()} in the BASPLab research community.`}>
+  <main id="main" class="container section">
+    <a class="text-link" href={href('people/?group=member')}>← Current members</a>
+    <div class="profile">
+      <aside>
+        <div class="profile-image">{person.data.image ? <img src={href(person.data.image)} alt={`Picture of ${name}`} width="320" height="320" /> : <span aria-hidden="true">{initials}</span>}</div>
+        <a class="button button--dark" href={`mailto:${email}?subject=${subject}`}>Get in touch <span aria-hidden="true">↗</span></a>
+        {person.data.email ? <a class="email" href={`mailto:${person.data.email}`}>{person.data.email}</a> : <p class="contact-note">Enquiries are directed through the BASPLab contact address.</p>}
+      </aside>
+      <article>
+        <p class="eyebrow">Current member</p>
+        <h1>{name}</h1>
+        <p class="role">{person.data.role}</p>
+        <section class="interests" aria-labelledby="interests-title">
+          <h2 id="interests-title">Research interests</h2>
+          {person.data.interests.length > 0 ? <ul>{person.data.interests.map((interest) => <li>{interest}</li>)}</ul> : <p>Research interests and profile details will be added shortly.</p>}
+        </section>
+        <div class="bio"><Content /></div>
+      </article>
+    </div>
+  </main>
+</Layout>
+
+<style>
+  .profile { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 70px; margin-top: 40px; }
+  aside { display: flex; flex-direction: column; align-items: flex-start; }
+  .profile-image { width: 220px; height: 220px; border-radius: 50%; overflow: hidden; background: #e9eeea; display: grid; place-items: center; margin-bottom: 25px; }
+  .profile-image img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; }
+  .profile-image span { font-size: 4.5rem; letter-spacing: -.07em; color: #99aca1; font-weight: 300; }
+  .email { display: block; font-size: .8rem; color: var(--accent); margin-top: 15px; overflow-wrap: anywhere; }
+  .contact-note { color: var(--muted); font-size: .75rem; line-height: 1.6; margin-top: 15px; max-width: 220px; }
+  h1 { font-size: clamp(2.4rem, 4vw, 4rem); margin: 20px 0 12px; }
+  .role { color: var(--muted); font-size: 1rem; }
+  .interests { border-top: 1px solid var(--line); margin-top: 35px; padding-top: 27px; max-width: 760px; }
+  .interests h2 { font-size: .75rem; text-transform: uppercase; letter-spacing: .1em; margin-bottom: 15px; }
+  .interests ul { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
+  .interests li { border: 1px solid var(--line); border-radius: 3px; color: var(--muted); font-size: .8rem; padding: 7px 11px; }
+  .interests p, .bio { color: var(--muted); line-height: 1.8; }
+  .bio { max-width: 760px; margin-top: 28px; }
+  .bio :global(p) { margin-bottom: 20px; }
+  @media (max-width: 700px) { .profile { grid-template-columns: 1fr; gap: 35px; } aside { max-width: 250px; } }
+</style>
