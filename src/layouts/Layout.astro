@@ -57,13 +57,28 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefin
     </header>
     <slot />
     <footer class="site-footer">
-      <div class="container footer-top">
-        <span class="footer-label">Find us</span>
-        <p>Heriot-Watt University · Edinburgh, EH14 4AS · Scotland, United Kingdom</p>
-        <a class="footer-university-link" href="https://www.hw.ac.uk/">Heriot-Watt University <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="container footer-bottom"><span>© {new Date().getFullYear()} BASPLab · Heriot-Watt University</span><div><a href="https://www.hw.ac.uk/about/professional-services/governance-and-legal-services/information-governance/protect-information/data-protection-overview/privacy-and-your-data-rights">Privacy</a><a href="https://www.hw.ac.uk/about/our-policies/accessibility">Accessibility</a></div></div>
-    </footer>
+  <div class="container footer-top">
+    <span class="footer-label">Find us</span>
+
+    <p>Heriot-Watt University · Edinburgh, EH14 4AS · Scotland, United Kingdom</p>
+
+    <a class="footer-university-link" href="https://www.hw.ac.uk/">
+      Heriot-Watt University <span aria-hidden="true">↗</span>
+    </a>
+  </div>
+
+  <div class="container footer-bottom">
+    <div class="footer-legal">
+      <span>© {new Date().getFullYear()} BASPLab · Heriot-Watt University</span>
+      <span>Scottish registered charity number SC000278</span>
+    </div>
+
+    <div>
+      <a href="https://www.hw.ac.uk/about/professional-services/governance-and-legal-services/information-governance/protect-information/data-protection-overview/privacy-and-your-data-rights">Privacy</a>
+      <a href="https://www.hw.ac.uk/about/our-policies/accessibility">Accessibility</a>
+    </div>
+  </div>
+</footer>
     <script>
       const toggle = document.querySelector<HTMLButtonElement>('.menu-toggle');
       const header = document.querySelector<HTMLElement>('.site-header');
