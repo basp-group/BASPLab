@@ -1,18 +1,10 @@
 {
-  "updatedAt": "2026-11-19T14:50:23.236Z",
+  "updatedAt": "2026-12-03T05:07:21.171Z",
   "groups": {
     "yves": {
       "source": "https://researchportal.hw.ac.uk/en/persons/yves-wiaux/publications/?format=rss",
-      "updatedAt": "2026-11-19T14:50:23.236Z",
+      "updatedAt": "2026-12-03T05:07:21.157Z",
       "publications": [
-        {
-          "title": "R2D2 for event-horizon-scale imaging",
-          "url": "https://researchportal.hw.ac.uk/en/publications/r2d2-for-event-horizon-scale-imaging/",
-          "publishedAt": "2026-11-11T00:00:00.000Z",
-          "publishedLabel": "11 Nov 2026",
-          "details": "Chu, C. S. , Shome, S., Dawson, A. & Wiaux, Y. , 11 Nov 2026 , (In preparation) In: The Astrophysical Journal Supplement.",
-          "type": "Research output : Contribution to journal › Article › peer-review"
-        },
         {
           "title": "A distributed resource-adaptive implementation of the widefield radio-interferometric measurement model for scalable image formation",
           "url": "https://researchportal.hw.ac.uk/en/publications/a-distributed-resource-adaptive-implementation-of-the-widefield-r/",
@@ -83,6 +75,14 @@
           "publishedAt": "2026-01-01T00:00:00.000Z",
           "publishedLabel": "Jan 2026",
           "details": "Bester, H. L., Kenyon, J. S., Repetti, A. , Perkins, S. J., Smirnov, O. M., Blecher, T., Mhiri, Y., Roth, J., Heywood, I., Wiaux, Y. & Hugo, B. V., Jan 2026 , In: Astronomy and Computing. 54 , 100996.",
+          "type": "Research output : Contribution to journal › Article › peer-review"
+        },
+        {
+          "title": "MROP: Modulated Rank-One Projections for compressive radio interferometric imaging",
+          "url": "https://researchportal.hw.ac.uk/en/publications/mrop-modulated-rank-one-projections-for-compressive-radio-interfe/",
+          "publishedAt": "2025-10-01T00:00:00.000Z",
+          "publishedLabel": "Oct 2025",
+          "details": "Leblanc, O., Chu, C. S., Jacques, L. & Wiaux, Y. , Oct 2025 , In: Monthly Notices of the Royal Astronomical Society. 543 , 2 , p. 1727-1747 21 p.",
           "type": "Research output : Contribution to journal › Article › peer-review"
         }
       ]
