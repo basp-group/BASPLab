@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T05:07:21.171Z",
+  "updatedAt": "2026-12-08T16:47:56.735Z",
   "groups": {
     "yves": {
       "source": "https://researchportal.hw.ac.uk/en/persons/yves-wiaux/publications/?format=rss",
@@ -89,8 +89,16 @@
     },
     "kazu": {
       "source": "https://researchportal.hw.ac.uk/en/persons/kazunori-akiyama/publications/?format=rss",
-      "updatedAt": "2026-11-12T14:48:49.128Z",
+      "updatedAt": "2026-12-08T16:47:56.735Z",
       "publications": [
+        {
+          "title": "VAPOLA – A multiyear, multiband polarization survey of AGNs and Sgr A * at millimeter wavelengths with ALMA: II. Spectropolarimetric properties and their evolution from 2017 to 2023",
+          "url": "https://researchportal.hw.ac.uk/en/publications/vapola-a-multiyear-multiband-polarization-survey-of-agns-and-sgr-/",
+          "publishedAt": "2026-11-01T00:00:00.000Z",
+          "publishedLabel": "Nov 2026",
+          "details": "Carlos, D., Goddi, C., Mus, A., Marchili, N., Rygl, K. L. J., Albentosa-Ruíz, E., Martí-Vidal, I., Akiyama, K. , Alberdi, A., Alef, W., Algaba, J. C., Amanaganti, R. G., Anantua, R., Antonopoulou, E., Asada, K., Azulay, R., Baczko, A. K., Ball, D., Bandyopadhyay, B. & Barrett, J. & 255 others , Bauböck, M., Benson, B. A., Bintley, D., Blackburn, L., Blundell, R., Bouman, K. L., Bower, G. C., Wielgus, M., Bremer, M., Brissenden, R., Britzen, S., Broderick, A. E., Broguiere, D., Bronzwaer, T., Bustamante, S., Carlstrom, J. E., Chael, A., Chan, C.-K., Chang, C.-S., Chang, D. O., Chatterjee, K., Chavez, E., Chen, M.-T., Chen, Y., Cheng, X., Chichura, P., Cho, I., Conroy, N. S., Conway, J. E., Crawford, T. M., Crew, G. B., Cruz-Osorio, A., Cui, Y., Curd, B., Dahale, R., Davelaar, J., de Kleuver, J., De Laurentis, M., Deane, R., Dexter, J., Dhruv, V., Dihingia, I. K., Doeleman, S. S., Dzib, S. A., Emami, R., Falcke, H., Farah, J. R., Fish, V. L., Fomalont, E., Ford, H. A., Foschi, M., Fraga-Encinas, R., Freeman, W. T., Friberg, P., Fromm, C. M., Fuentes, A., Galison, P., Gammie, C. F., García, R., Gentaz, O., Georgiev, B., Gold, R., Gómez-Ruiz, A. I., Miller, B. G., Gómez, J. L., Gu, M., Gurwell, M., Hada, K., Haggard, D., Hesper, R., Heumann, D., Ho, L. C., Ho, P., Hoak, D., Honma, M., Huang, C.-W. L., Hughes, D. H., Ikeda, S., Impellizzeri, C. M. V., Inoue, M., Issaoun, S., Iwata, Y., James, D. J., Jannuzi, B. T., Janssen, M., Jeter, B., Jiang, W., Jiménez-Rosales, A., Johnson, M. D., Jorstad, S., Jones, A. C., Joshi, A. V., Jung, T., Kawashima, T., Keating, G. K., Kettenis, M., Kim, D.-J., Kim, J.-Y., Kim, J., Kim, J., Kino, M., Knollmüller, J., Koay, J. Y., Kocherlakota, P., Kofuji, Y., Koyama, S., Kramer, C., Kramer, J. A., Kramer, M., Krichbaum, T. P., Kuo, C.-Y., La Bella, N., Lee, D., Lee, S.-S., Levis, A., Li, S., Li, Z., Lico, R., Lindahl, G., Lindqvist, M., Lisakov, M., Liu, J., Liu, K., Liuzzo, E., Lo, W.-P., Lobanov, A. P., Loinard, L., Lonsdale, C. J., Lowitz, A. E., Lu, R.-S., MacDonald, N. R., Mao, J., Markoff, S., Marrone, D. P., Marscher, A. P., Matsushita, S., Matthews, L. D., Medeiros, L., Menten, K. M., Messias, H., Mizuno, I., Mizuno, Y., Montgomery, J., Moriyama, K., Mościbrodzka, M., Mulaudzi, W., Müller, C., Müller, H., Musoke, G., Myserlis, I., Nagai, H., Nagar, N. M., Nair, D. G., Nakamura, M., Narayanan, G., Natarajan, I., Nathanail, A., Navarro Fuentes, S., Neilsen, J., Ni, C., Nilipour, A., Nowak, M. A., Okino, H., Olivares Sánchez, H. R., Özel, F., Palumbo, D. C. M., Paraschos, G. F., Park, J., Parsons, H., Patel, N., Pen, U.-L., Pesce, D. W., Piétu, V., Plavin, A., PopStefanija, A., Porth, O., Prather, C., Principe, G., Psaltis, D., Pu, H.-Y., Rahlin, A., Ramakrishnan, V., Rao, R., Rawlings, M. G., Ricarte, A., Ricci, L., Ripperda, B., Röder, J., Roelofs, F., Romero-Cañizales, C., Ros, E., Roshanineshat, A., Rottmann, H., Roy, A. L., Ruiz, I., Ruszczyk, C., Salas, L. D. S., Sánchez, S., Sánchez-Argüelles, D., Sánchez-Portal, M., SaraerToosi, A., Sasada, M., Satapathy, K., Saurabh, Savolainen, T., Schuster, K. F., Shen, Z., Silpa, S., Smith, R., Sohn, B. W., SooHoo, J., Souccar, K., Stanway, J. S., Sun, H., Tetarenko, A. J., Tiede, P., Tilanus, R. P. J., Titus, M., Toma, K., Torne, P., Toscano, T., Traianou, E., Trippe, S., Turk, M., Uniyal, A. , van Bemmel, I., van den Berg, B., van Langevelde, H. J., van Rossum, D. R., von Fellenberg, S. D., Vos, J., Wagner, J., Wang, Z., Ward-Thompson, D., Wardle, J., Washington, J. E., Weintroub, J., Wiik, K., Wondrak, M. F., Wong, G. N., Wongphexhauxsorn, J., Wu, Q., Yamaguchi, P., Yfantis, A., Yoon, D., Young, A., Younsi, Z., Yu, W., Yuan, F., Yuan, Y.-F., Zeng, A.-L., Zensus, J. A., Zhang, S., Zhao, B. & Zhao, G.-Y. , Nov 2026 , In: Astronomy and Astrophysics. 715 , A437.",
+          "type": "Research output : Contribution to journal › Article › peer-review"
+        },
         {
           "title": "Dynamics and geometry of the inner sub-parsec-scale jet in 3C 279 observed with the Event Horizon Telescope",
           "url": "https://researchportal.hw.ac.uk/en/publications/dynamics-and-geometry-of-the-inner-sub-parsec-scale-jet-in-3c-279/",
@@ -161,14 +169,6 @@
           "publishedAt": "2026-06-23T00:00:00.000Z",
           "publishedLabel": "23 Jun 2026",
           "details": "Akiyama, K. , 23 Jun 2026 .",
-          "type": "Research output : Contribution to conference › Abstract"
-        },
-        {
-          "title": "Next-Generation Science and the Role of JCMT in EHT and BHEX",
-          "url": "https://researchportal.hw.ac.uk/en/publications/next-generation-science-and-the-role-of-jcmt-in-eht-and-bhex/",
-          "publishedAt": "2026-06-09T00:00:00.000Z",
-          "publishedLabel": "9 Jun 2026",
-          "details": "Akiyama, K. , 9 Jun 2026 .",
           "type": "Research output : Contribution to conference › Abstract"
         }
       ]
