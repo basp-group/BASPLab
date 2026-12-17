@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T01:16:40.820Z",
+  "updatedAt": "2026-12-17T11:43:40.735Z",
   "groups": {
     "yves": {
       "source": "https://researchportal.hw.ac.uk/en/persons/yves-wiaux/publications/?format=rss",
-      "updatedAt": "2026-12-16T01:16:40.819Z",
+      "updatedAt": "2026-12-17T11:43:40.735Z",
       "publications": [
         {
           "title": "A distributed resource-adaptive implementation of the widefield radio-interferometric measurement model for scalable image formation",
@@ -62,6 +62,14 @@
           "type": "Research output : Contribution to journal › Article › peer-review"
         },
         {
+          "title": "RAPHA - RAndom PHased Arrays for data dimensionality reduction in radio astronomy: from compressed acquisition to image formation",
+          "url": "https://researchportal.hw.ac.uk/en/publications/rapha-random-phased-arrays-for-data-dimensionality-reduction-in-r/",
+          "publishedAt": "2026-01-01T00:00:00.000Z",
+          "publishedLabel": "2026",
+          "details": "Chu, C. S. , Leblanc, O., Leeb, D., Jacques, L., Dabbech, A. & Wiaux, Y. , 2026 , (In preparation) In: The Astrophysical Journal Supplement.",
+          "type": "Research output : Contribution to journal › Article › peer-review"
+        },
+        {
           "title": "Africanus III. pfb-imaging–A flexible radio interferometric imaging suite",
           "url": "https://researchportal.hw.ac.uk/en/publications/africanus-iii-pfb-imaginga-flexible-radio-interferometric-imaging/",
           "publishedAt": "2026-01-01T00:00:00.000Z",
@@ -75,14 +83,6 @@
           "publishedAt": "2025-10-01T00:00:00.000Z",
           "publishedLabel": "Oct 2025",
           "details": "Leblanc, O., Chu, C. S., Jacques, L. & Wiaux, Y. , Oct 2025 , In: Monthly Notices of the Royal Astronomical Society. 543 , 2 , p. 1727-1747 21 p.",
-          "type": "Research output : Contribution to journal › Article › peer-review"
-        },
-        {
-          "title": "Toward a Robust R2D2 Paradigm for Radio-interferometric Imaging: Revisiting Deep Neural Network Training and Architecture",
-          "url": "https://researchportal.hw.ac.uk/en/publications/toward-a-robust-r2d2-paradigm-for-radio-interferometric-imaging-r/",
-          "publishedAt": "2025-10-01T00:00:00.000Z",
-          "publishedLabel": "Oct 2025",
-          "details": "Aghabiglou, A. , Chu, C. S., Tang, C., Dabbech, A. & Wiaux, Y. , Oct 2025 , In: The Astrophysical Journal Supplement. 280 , 2 , 63.",
           "type": "Research output : Contribution to journal › Article › peer-review"
         }
       ]
